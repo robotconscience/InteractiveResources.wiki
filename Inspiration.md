@@ -23,8 +23,10 @@
 * [Obscura Digital](http://obscuradigital.com/)
 * [Aram Bartholl](http://datenform.de/)
 
-### Around NYC
+### Galleries: New York
 * [Eyebeam](http://eyebeam.org)
 * [Bitforms Gallery](http://www.bitforms.com/index.php)
+* [Muriel Guepin](http://www.murielguepingallery.com/)
+* [TRANSFER Gallery](http://transfergallery.com/)
 * [319 Scholes](http://319scholes.org/)
 * [Center for Architecture](http://cfa.aiany.org/index.php?section=center-for-architecture)
