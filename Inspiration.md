@@ -1,0 +1,30 @@
+### Blogs
+* [Creative Apps](http://creativeapplications.net)
+* [Interactive Architecture](http://www.interactivearchitecture.org)
+* [Inventing Interactive](http://www.inventinginteractive.com/)
+* [Interactive Stuff](http://interactivestuff.tumblr.com)
+* [PSFK](http://www.psfk.org)
+* [Triangulation Blog](http://www.triangulationblog.com)
+* [Rhizome](http://rhizome.org)
+* [F.A.T.](http://fffff.at/)
+* [Greatest Hits + Misses of Physical Computing](http://www.tigoe.net/blog/category/physicalcomputing/176)
+
+### Artists + Organizations
+* [LAB at Rockwell Group](http://www.rockwellgroup.com/lab)
+* [Flightphase](http://www.flightphase.com/)
+* [Local Projects](http://localprojects.net/)
+* [HUSH](http://heyhush.com/)
+* [rAndom International](http://random-international.com/)
+* [Jason Bruges Studio](http://www.jasonbruges.com/)
+* [Troika](http://troika.uk.com/)
+* [UVA](uva.co.uk)
+* [Yes Yes No](http://yesyesno.com/)
+* [Design I/O](http://design-io.com/)
+* [Obscura Digital](http://obscuradigital.com/)
+* [Aram Bartholl](http://datenform.de/)
+
+### Around NYC
+* [Eyebeam](http://eyebeam.org)
+* [Bitforms Gallery](http://www.bitforms.com/index.php)
+* [319 Scholes](http://319scholes.org/)
+* [Center for Architecture](http://cfa.aiany.org/index.php?section=center-for-architecture)
