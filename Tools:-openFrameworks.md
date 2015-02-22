@@ -2,7 +2,7 @@
 
 #Getting started with openFrameworks
 ##Getting Started: Online
-The best place to start is with openFrameworks' online tutorials. Their introduction (written by Jeff!) and first steps sections will help you get your feet wet. A lot of the tutorials are specifically targeted to Processing users. On the OF tutorials site, there is also a "developers" section that will give a more technical explanation of the structure, choices the OF devs have made, etc.
+The best place to start is with openFrameworks' online tutorials. Their introduction and first steps sections will help you get your feet wet. A lot of the tutorials are specifically targeted to Processing users. On the OF tutorials site, there is also a "developers" section that will give a more technical explanation of the structure, choices the OF devs have made, etc.
 
 Your best friend in all this (once you complete some intro tutorials) will be the OF forum. It's an amazing community; once you get through some of these links you'll see some familiar faces posting on the forum. 
 [http://forum.openframeworks.cc](OF Forum)
